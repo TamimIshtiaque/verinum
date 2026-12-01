@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verinum"
+version = "0.1.0"
+description = "Zero-dependency numerical integrity and statistical consistency linter for research papers, markdown reports, and analytics briefs."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Kazi Tamim Ishtiaque"}
+]
+keywords = ["statistics", "research", "grim-test", "linter", "data-analysis", "reproducibility"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.scripts]
+verinum = "verinum.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
