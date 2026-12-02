@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .titlebar { fill: #161b22; }
+      .title { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace; font-size: 12.5px; }
+      .prompt { fill: #58a6ff; font-weight: bold; }
+      .cmd { fill: #e6edf3; }
+      .key { fill: #79c0ff; }
+      .str { fill: #a5d6ff; }
+      .num { fill: #7ee787; }
+      .punct { fill: #8b949e; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="438" rx="10" class="bg"/>
+  <path d="M1 11 a10 10 0 0 1 10 -10 h858 a10 10 0 0 1 10 10 v28 h-878 z" class="titlebar"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="20" r="6" fill="#27c93f"/>
+  <text x="440" y="24" text-anchor="middle" class="title">verinum — Machine-Readable JSON Output (--json)</text>
+
+  <text x="24" y="66" class="mono">
+    <tspan class="prompt">$</tspan>
+    <tspan class="cmd"> verinum examples/sample_paper.md --json</tspan>
+  </text>
+  <text x="24" y="92" class="mono punct">{</text>
+  <text x="24" y="112" class="mono"><tspan class="key">  "total_findings"</tspan><tspan class="punct">: </tspan><tspan class="num">3</tspan><tspan class="punct">,</tspan></text>
+  <text x="24" y="132" class="mono"><tspan class="key">  "files"</tspan><tspan class="punct">: [</tspan></text>
+  <text x="24" y="152" class="mono"><tspan class="punct">    {</tspan></text>
+  <text x="24" y="172" class="mono"><tspan class="key">      "path"</tspan><tspan class="punct">: </tspan><tspan class="str">"examples/sample_paper.md"</tspan><tspan class="punct">,</tspan></text>
+  <text x="24" y="192" class="mono"><tspan class="key">      "findings"</tspan><tspan class="punct">: [</tspan></text>
+  <text x="24" y="212" class="mono"><tspan class="punct">        {</tspan></text>
+  <text x="24" y="232" class="mono"><tspan class="key">          "rule"</tspan><tspan class="punct">: </tspan><tspan class="str">"SUBGROUP_SUM_MISMATCH"</tspan><tspan class="punct">, </tspan><tspan class="key">"severity"</tspan><tspan class="punct">: </tspan><tspan class="str">"ERROR"</tspan><tspan class="punct">, </tspan><tspan class="key">"line"</tspan><tspan class="punct">: </tspan><tspan class="num">4</tspan><tspan class="punct">,</tspan></text>
+  <text x="24" y="252" class="mono"><tspan class="key">          "reported"</tspan><tspan class="punct">: </tspan><tspan class="str">"N=50 vs (24 + 25 = 49)"</tspan><tspan class="punct">, </tspan><tspan class="key">"expected"</tspan><tspan class="punct">: </tspan><tspan class="str">"N=49"</tspan></text>
+  <text x="24" y="272" class="mono"><tspan class="punct">        },</tspan></text>
+  <text x="24" y="292" class="mono"><tspan class="punct">        {</tspan></text>
+  <text x="24" y="312" class="mono"><tspan class="key">          "rule"</tspan><tspan class="punct">: </tspan><tspan class="str">"PCT_MISMATCH"</tspan><tspan class="punct">, </tspan><tspan class="key">"severity"</tspan><tspan class="punct">: </tspan><tspan class="str">"ERROR"</tspan><tspan class="punct">, </tspan><tspan class="key">"line"</tspan><tspan class="punct">: </tspan><tspan class="num">7</tspan><tspan class="punct">,</tspan></text>
+  <text x="24" y="332" class="mono"><tspan class="key">          "reported"</tspan><tspan class="punct">: </tspan><tspan class="str">"28.5%"</tspan><tspan class="punct">, </tspan><tspan class="key">"expected"</tspan><tspan class="punct">: </tspan><tspan class="str">"25.5%"</tspan></text>
+  <text x="24" y="352" class="mono"><tspan class="punct">        },</tspan></text>
+  <text x="24" y="372" class="mono"><tspan class="punct">        {</tspan></text>
+  <text x="24" y="392" class="mono"><tspan class="key">          "rule"</tspan><tspan class="punct">: </tspan><tspan class="str">"GRIM_IMPOSSIBLE_MEAN"</tspan><tspan class="punct">, </tspan><tspan class="key">"severity"</tspan><tspan class="punct">: </tspan><tspan class="str">"ERROR"</tspan><tspan class="punct">, </tspan><tspan class="key">"line"</tspan><tspan class="punct">: </tspan><tspan class="num">8</tspan><tspan class="punct">,</tspan></text>
+  <text x="24" y="412" class="mono"><tspan class="key">          "reported"</tspan><tspan class="punct">: </tspan><tspan class="str">"3.42"</tspan><tspan class="punct">, </tspan><tspan class="key">"expected"</tspan><tspan class="punct">: </tspan><tspan class="str">"3.44 (nearest valid mean for N=25, items=1)"</tspan></text>
+  <text x="24" y="428" class="mono"><tspan class="punct">        } ] } ] }</tspan></text>
+</svg>

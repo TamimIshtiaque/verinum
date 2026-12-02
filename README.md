@@ -18,6 +18,16 @@ Existing tools (such as `statcheck` in R) focus on APA-formatted PDFs. `verinum`
 
 ---
 
+## Screenshots
+
+### CLI Audit &amp; Test Suite
+![verinum CLI audit output](docs/screenshots/cli_audit.svg)
+
+### Machine-Readable JSON Output (`--json`)
+![verinum JSON output](docs/screenshots/json_output.svg)
+
+---
+
 ## Installation
 
 ```bash

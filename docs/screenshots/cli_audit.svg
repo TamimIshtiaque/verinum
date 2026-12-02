@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+  <defs>
+    <style>
+      .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .titlebar { fill: #161b22; }
+      .title { fill: #8b949e; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; }
+      .mono { font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace; font-size: 13px; }
+      .prompt { fill: #58a6ff; font-weight: bold; }
+      .cmd { fill: #e6edf3; }
+      .fail { fill: #f85149; font-weight: bold; }
+      .pass { fill: #3fb950; font-weight: bold; }
+      .rule { fill: #d29922; }
+      .dim { fill: #8b949e; }
+      .text { fill: #c9d1d9; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="878" height="418" rx="10" class="bg"/>
+  <path d="M1 11 a10 10 0 0 1 10 -10 h858 a10 10 0 0 1 10 10 v28 h-878 z" class="titlebar"/>
+  <circle cx="22" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="20" r="6" fill="#27c93f"/>
+  <text x="440" y="24" text-anchor="middle" class="title">verinum — CLI Audit &amp; Test Suite</text>
+
+  <text x="24" y="68" class="mono">
+    <tspan class="prompt">$</tspan>
+    <tspan class="cmd"> verinum examples/sample_paper.md --strict</tspan>
+  </text>
+  <text x="24" y="94" class="mono">
+    <tspan class="fail">[FAIL]</tspan>
+    <tspan class="text"> examples/sample_paper.md: 3 issue(s) found:</tspan>
+  </text>
+  <text x="24" y="118" class="mono">
+    <tspan class="dim">  Line 4 </tspan>
+    <tspan class="fail">[ERROR]</tspan>
+    <tspan class="rule"> (SUBGROUP_SUM_MISMATCH)</tspan>
+    <tspan class="text">: Subgroup counts (24 + 25 = 49) do not equal reported N=50.</tspan>
+  </text>
+  <text x="24" y="140" class="mono">
+    <tspan class="dim">  Line 7 </tspan>
+    <tspan class="fail">[ERROR]</tspan>
+    <tspan class="rule"> (PCT_MISMATCH)</tspan>
+    <tspan class="text">: Percentage mismatch for 12/47: reported 28.5%, expected 25.5%.</tspan>
+  </text>
+  <text x="24" y="162" class="mono">
+    <tspan class="dim">  Line 8 </tspan>
+    <tspan class="fail">[ERROR]</tspan>
+    <tspan class="rule"> (GRIM_IMPOSSIBLE_MEAN)</tspan>
+    <tspan class="text">: mean 3.42 is impossible for integer data with N=25</tspan>
+  </text>
+  <text x="24" y="182" class="mono">
+    <tspan class="text">         (closest valid: 3.44).</tspan>
+  </text>
+
+  <text x="24" y="220" class="mono">
+    <tspan class="prompt">$</tspan>
+    <tspan class="cmd"> verinum examples/clean_paper.md --strict</tspan>
+  </text>
+  <text x="24" y="246" class="mono">
+    <tspan class="pass">[PASS]</tspan>
+    <tspan class="text"> examples/clean_paper.md: 0 numerical inconsistencies found.</tspan>
+  </text>
+
+  <text x="24" y="286" class="mono">
+    <tspan class="prompt">$</tspan>
+    <tspan class="cmd"> python -m unittest discover -s tests -v</tspan>
+  </text>
+  <text x="24" y="312" class="mono dim">test_impossible_mean (test_verinum.TestGrim) ... ok</text>
+  <text x="24" y="332" class="mono dim">test_mismatched_percentage (test_verinum.TestPercentage) ... ok</text>
+  <text x="24" y="352" class="mono dim">test_audit_sample_paper (test_verinum.TestScannerAndCli) ... ok</text>
+  <text x="24" y="372" class="mono dim">...</text>
+  <text x="24" y="396" class="mono">
+    <tspan class="pass">Ran 11 tests in 0.002s — OK</tspan>
+  </text>
+</svg>
